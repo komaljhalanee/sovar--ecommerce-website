@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.outer{
+    margin: 70px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    display: flex;
+    height: 580px;
+    /* padding-bottom: 50px; */
+}
+.inner1{
+    width: 50%;
+    /* border: 2px solid black; */
+    display: flex;
+}
+
+.inner1 img{
+    width: 100%;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.inner2{
+    width: 50%;
+    /* border: 2px solid black; */
+}
+
+.in2-t{
+    margin-top: 30px;
+    text-align: center;
+}
+
+.in2-t h3{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.in2-t p{
+    margin: 10px 90px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: normal;
+}
+
+.in2-t img{
+    width: 130px;
+    margin-bottom: 10px;
+}
+
+.in2-f {
+    margin: 20px 80px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 25px 40px;
+    border-radius: 10px;
+    font-size: small;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.in2-f input{
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding: 0px 5px;
+    height: 30px;
+    width: 300px;
+    /* text-align: left; */
+}
+
+.in2-f p{
+    /* margin-right: 15px; */
+    /* float: right; */
+    font-size: x-small;
+    color: #171420;
+    text-decoration: underline;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* border: 1px solid black; */
+}
+
+#password{
+    margin-bottom: 3px;
+}
+
+.button{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 8px 133px;
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(6, 30, 48, 1) 50%, rgba(0, 0, 0, 1) 100%);
+    color: white;
+    border-radius: 2px;
+}
+
+.break{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #999;
+    margin: 8px 10px;
+}
+.break hr{
+    flex: 1;
+    border: none;
+    background-color: #ccc;
+    height: 1px;
+
+}
+
+.break span{
+    margin: 0 10px;
+    font-size: 14px;
+    color: gray;
+}
+
+.gog{
+    display: flex;
+    /* align-items: center; */
+    /* text-align: center; */
+    justify-content: center;
+    /* border: 1px solid black; */
+    padding: 8px 40px;
+    border-radius: 2px;
+    
+}
+
+.gog img{
+    width: 14px;
+    height: 14px;
+    margin-top: 3px;
+    margin-right: 8px;
+}
+
+.gog p{
+    font-size: smaller;
+    text-decoration: none;
+    color: #999;
+}
+
+.last{
+    padding: 10px 0px;
+    border-radius: 2px;
+    /* border: 1px solid black; */
+    /* align-items: center; */
+    justify-content: center;
+    /* text-align: center; */
+    display: flex;
+}
+
+.last p{
+    font-size: small;
+    text-decoration: none;
+    
+}

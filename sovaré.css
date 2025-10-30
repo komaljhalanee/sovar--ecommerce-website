@@ -1,0 +1,300 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar img{
+    height: 25px;
+    margin: 10px;
+    margin-left: 60px;
+}
+
+.navbar button{
+    margin: 10px 5px;
+    position: relative;
+    left: 32rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 40px;
+    padding: 8px 12px;
+    color: whitesmoke;
+    background-color: black;
+    border: none;
+}
+
+.navbar button:hover{
+    background-color: white;
+    color: black;
+}
+
+.signlogin{
+    text-decoration: none;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    margin-top: 5px;
+    justify-content: center;
+    padding: 1px;
+    position: relative;
+    left: 16rem;        
+    }
+
+.nav-links li{
+    margin: 8px;
+    margin-left: 25px;
+    /* margin-right: 2px; */
+}
+
+li{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* font-weight: bold; */
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    padding: 8px 12px;
+}
+
+.nav-links a:hover{
+    background-color: black;
+    border-radius: 30px;
+}
+
+.navbar{
+    background-color: #FF8225;
+    display: flex;
+    height: 48px;
+}
+
+.header-links{
+    list-style: none;
+    display: flex;
+    position: relative;
+    left: 45rem;
+    /* justify-content: right; */
+}
+
+.header-links a{
+    color: white;
+    text-decoration: none;    
+}
+
+.header-links li{
+    /* margin: px; */
+    margin-left: 10px;
+    margin-right: 30px;
+    float: right;
+    
+}
+
+.header{
+    background-color: black;
+    display: flex;
+}
+
+.header-p{
+    position: relative;
+    left: 3.5rem;
+    color: white;
+}
+
+.header{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    padding: 10px;
+}
+
+#main-div{
+    background-image: url(images/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 665px;
+    
+}
+
+.img-text{
+    color: white;
+    margin-top: 180px;
+    margin-left: 200px;
+}
+
+.p1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.p2{
+    /* font-family: 'Patrick Hand SC'; */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 60px;
+    color: #FF8225; 
+}
+
+.p3{
+    font-family: Arial, Helvetica, sans-serif;
+    /* font-size: 20px; */
+    margin-bottom: 10px;
+}
+
+.shopnow{
+    padding: 8px 6px;
+    background-color: black;
+    color: whitesmoke;
+}
+
+button:hover{
+    background-color: #FF8225;
+    color: white;
+
+}
+
+.about-us img{
+    height: 350px;
+    /* border-radius: 70px; */
+    margin-left: 80px;
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+
+.about-us{
+    display: flex;
+    background-color: rgba(128, 128, 128, 0.171);
+    /* position: absolute; */
+}
+
+.story h1{
+    margin-top: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    color: #173B45;
+    /* position: relative;
+    right: -180px; */
+}
+
+.story{
+    padding: 30px;
+    margin-right: 50px;
+    margin-left: 20px;
+}
+
+.story p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+.footer{
+    height: 300px;
+    background: #000000;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(6, 30, 48, 1) 50%, rgba(0, 0, 0, 1) 100%);
+    display: flex;
+    color: white;
+    
+}
+
+.fir-f{
+    list-style: none;
+    line-height: 28px;
+}
+
+.sec-f{
+    list-style: none;
+    line-height: 28px;
+
+}
+
+.thi-f{
+    list-style: none;
+    line-height: 28px;
+
+}
+.fir-f a{
+    text-decoration: none;
+    color: white;
+
+    
+}
+
+.sec-f a{
+    text-decoration: none;
+    color: white;
+}
+
+.thi-f a{
+    text-decoration: none;
+    color: white;
+
+}
+
+.first{
+    margin: 40px;
+    margin-top: 60px;
+    margin-left: 8rem;
+    padding-bottom: 1px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sec{
+    margin:40px;
+    margin-left: 200px;
+    margin-top: 60px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.third{
+    margin: 40px;
+    margin-left: 200px;
+    margin-top: 60px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+/* footer p{
+    margin-top: 30px;
+} */
+
+.first p{
+    margin-bottom: 20px;
+}
+
+.sec p{
+    margin-bottom: 20px;
+}
+
+.third p{
+    margin-bottom: 20px;
+}
+
+.img-link img{
+    width: 20px;
+}
+
+.img-link{
+    list-style: none;
+    line-height: 28px;
+    
+}
+
+.img-f{
+    margin:40px;
+    margin-left: 200px;
+    margin-top: 60px;
+    
+}
+
+.globe{
+    margin-bottom: 20px;
+    width: 20px;
+    
+}
+
+
+
+
+
